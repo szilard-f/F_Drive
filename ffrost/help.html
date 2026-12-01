@@ -232,6 +232,26 @@
                   A felugró ablakban kiválasztható egy vagy több "zip", illetve "JSON" fájl, amelyeket a program beolvas, ellenőriz és feldolgoz.
 				  A már korábban betöltött fájlokat kihagyja, így elkerülhető az ismételt feldolgozás. A folyamat során - amennyiben a forrásadat nem tartalmaz "GPS" adatot, nem engedi megnyitni, illetve ha nem tartalmazza a "GÉPKOCSIVEZETŐ" és feltételezhetően nem tartalmazza az "ELINDULÁSOK-MEGÁLLÁSOK" adatait, figyelmeztet, de ebben az esetben továbbengedi a folyamatot. Más kérdés, hogy pl. hiányos megállás adatok mellett mennyire észszerű folytatni a munkát...
 			   </p>
+               <div class="callout">
+               <span class="badge pulse prominent">Új funkció</span><br>
+			   <p>
+                  <strong>Nyomvonal beolvasása:</strong>  Webbase felületén, a "Jelentésadatok" menüpontban lehetőség van EGY kiválasztott jármű teljes napi GPS-adatállományának letöltésére.<br>
+				  A letöltött fájl beolvasását követően – a korábban használt RouteConverter programhoz hasonlóan – a megtett útvonal GPS-pontról GPS-pontra haladva virtuálisan is végigjárható.<br>
+                  A beolvasott adatok GPX-, illetve navigációs célú KML-formátumban is exportálhatók. KML-exportálás esetén egy túraleírás jellegű PDF-dokumentum is készül, amely kizárólag a 30 másodpercnél hosszabb megállásokat tartalmazza. 	
+			   </p>
+			   </div>
+			   <p>	
+			   <div class="callout">
+               <span class="badge pulse prominent">Új funkció</span><br>
+			   <p>
+                  <strong>Bevételadatok megnyitása:</strong>  Azonos időszak gépjármű- és bevétel adatait (bevétel naponként) beolvasva elérhetővé válik a Forgalmi statisztikák menü, melyben különböző kimutatások, grafikonok készíthetők el könnyedén. Ez a funkció csak már beolvasott JSON-fájlok esetén lehetséges, ráadásul a program az időszak egyezését is figyeli.   
+			   </p>
+			   </div>  
+			   
+			   
+			   
+			   
+			   
                <p>
                   <strong>Mentés:</strong> Biztonsági mentést készít a betöltött adatokból. Érdemes minden nagyobb időszakot átölelő adat beolvasását követően végrehajtani, így nem kell legközelebb a webbase rendszeréből újra letölteni azt. 
                   A mentett fájl neve a kezdő és végdátumot tartalmazza, és a <code>D:\F_Drive\Backup</code> könyvtárba kerül elmentésre.<br>
@@ -279,12 +299,17 @@
                   <strong>Több azonos túra (nap) analízise:</strong> A funkció egy autó egy napjának több, az adatbázisban szereplő azonos "hétnapon" történt túra adatait dolgozza fel települések szerinti elosztásban. Több táblázatban <a href="fdrive/pic/több_vasárnap_r.jpg" target="_blank"> jeleníti meg.</a> az információkat (max. 4 dátumos csoportokban), melyekben az átlagos értékek is kiszámolásra kerülnek és az ettől 15%-tól nagyobb eltérésű értékek piros színnel jelöltek. Lényeges, hogy itt - az előző menü funkciójától eltérően - amennyiben az autó visszatér egy-egy településre, akkor azok az adatok összeadódnak, míg az előzőnél teljesen megmarad a kronológiai sorrend. A településlista és ezáltal az adatsor dinamikusan nőhet, azaz ha egy település későbbi alkalommal jelenik meg, a listában már látható lesz, az előzőből adódóan viszont alul.
                </p>
 
-               <div class="callout">
-               <span class="badge pulse prominent">Új funkció</span><br>
+
                <p>
                   <strong>Komplex napi kimutatés:</strong> Ezzel a funkcióval a beolvasott webbase adatokból tudunk átlátható, <a href="fdrive/pic/komplex.jpg" target="_blank"> túraleírás-szerű kimutatást</a> generálni egy-egy napról anélkül, hogy az adatbázist megbolygatnánk. Tartalmazza a túra egyszerű megállási statisztikáját, ugyanezt 16 óra utáni időszakra is, illetve a lista szélső oszlopában kattintható ikonokkal a térképen is megjeleníthetők az egyes megállások. (Megállások megjelenítése: 30 másodpercnél nagyobb és csak azok a települések, ahol a tartózkodási idő több, mint 10 perc.) Ebben a listában szükség esetén a módosított túrakezdési időpont is érvényesül, a jelentés pedig automatikusan mentésre kerül a <code>D:\F_Drive\Túraanalízis</code> mappába.  
                </p>
-               </div>  
+			   <div class="callout">
+               <span class="badge pulse prominent">Új funkció - FONTOS FEJLESZTÉS!</span><br>
+               <p>
+                  <strong>Túraanalízis -  terv és tény:</strong> Segítségével a beolvasott JSON-adatokban szereplő útvonalak összevethetők a menetrend szerinti túrákkal.  
+               </p>
+
+			   </div>  
 
 
                <h3>Túrák</h3>
