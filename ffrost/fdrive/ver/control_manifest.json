@@ -1,7 +1,4 @@
 {
-  "force_stop_outlook": 0,
-  "outlook_latest_version": "1.46.6.4",
-  "outlook_automatic_order_processing_depots": [],
-  "outlook_automatic_notification_sending_depots": ["08", "09", "10", "12"],
+  "force_stop_outlook": 1,
   }
 }
