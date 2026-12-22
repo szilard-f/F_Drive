@@ -5,6 +5,8 @@
     "több új funkció",
 	""
   ],
+  "force_update": 6,
+  "force_stop": 0,
   "force_stop_android": 1,
   "android_latest_version": "1.32.2",
   "force_stop_fdnoti": 1,
@@ -12,13 +14,16 @@
   "fdnoti_download_url": "https://api.fdriveanalytics.com/fdnoti",
   "fdnoti_install_url": "https://fdriveanalytics.com/ffrost/fdrive/pic/canvas.png",
   "force_stop_outlook": 1,
-  "outlook_latest_version": "1.52.2.0",
-  "outlook_automatic_order_processing_depots": ["08", "09", "10", "12"],
+  "outlook_latest_version": "1.46.6.4",
+  "outlook_automatic_order_processing_depots": [],
   "outlook_automatic_notification_sending_depots": ["08", "09", "10", "12"],
   "disable_tours": 0,
   "enable_deleted": [],
   "uninstall": 0,
   "force_depot_selected": ["01", "02", "03", "04", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25"],
   "locale_db_deleted": [],
+  "sftp": {
+    "host": "fdriveanalytics.v4y.hu",
+    "host2": "api.fdriveanalytics.com"
   }
 }
