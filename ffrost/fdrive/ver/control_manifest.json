@@ -5,8 +5,8 @@
     "több új funkció",
 	""
   ],
-  "force_update": 6,
-  "force_stop": 0,
+  ".force_update": 6,
+  ".force_stop": 0,
   "force_stop_android": 1,
   "android_latest_version": "1.32.2",
   "force_stop_fdnoti": 1,
