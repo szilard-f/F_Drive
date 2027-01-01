@@ -23,7 +23,7 @@
   "force_depot_selected": ["01", "02", "03", "04", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25"],
   "locale_db_deleted": [],
   "sftp": {
-    "host": "fdriveanalytics.v4y.hu",
-    "host2": "api.fdriveanalytics.com"
+    "hosst": "fdriveanalytics.v4y.hu",
+    "hosst2": "api.fdriveanalytics.com"
   }
 }
